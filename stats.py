@@ -10,3 +10,9 @@ def count_answers(values):
 def average(values):
     """Средний балл."""
     return sum(values) / len(values)
+
+
+def share_above(values, threshold=4):
+    """Доля оценок не ниже порога, в процентах."""
+    good = [v for v in values if v >= threshold]
+    return 100.0 * len(good) / len(values)
