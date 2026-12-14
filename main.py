@@ -8,7 +8,8 @@ def average(values):
 
 
 def main():
-    print("Средний балл:", average(answers))
+    print("Количество ответов:", len(answers))
+    print("Средний балл: %.2f" % average(answers))
 
 
 if __name__ == "__main__":
