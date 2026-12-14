@@ -22,3 +22,8 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+def spread(values):
+    """Разброс оценок: разность максимума и минимума."""
+    return max(values) - min(values)
