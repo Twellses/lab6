@@ -1,0 +1,15 @@
+# main.py - расчёт показателей онлайн-опроса
+answers = [4, 5, 3, 5, 4, 2, 5, 4]
+
+
+def average(values):
+    """Среднее арифметическое по списку оценок."""
+    return sum(values) / len(values)
+
+
+def main():
+    print("Средний балл:", average(answers))
+
+
+if __name__ == "__main__":
+    main()
