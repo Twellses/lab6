@@ -18,6 +18,7 @@ def main():
     print("Средний балл: %.2f" % average(answers))
     print("Доля положительных ответов: %.1f%%"
           % share_of_positive(answers))
+    print("Разброс оценок:", spread(answers))
 
 
 if __name__ == "__main__":
