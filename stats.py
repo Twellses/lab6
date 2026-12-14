@@ -8,11 +8,15 @@ def count_answers(values):
 
 
 def average(values):
-    """Средний балл."""
+    """Средний балл. Для пустого списка возвращает 0."""
+    if not values:
+        return 0.0
     return sum(values) / len(values)
 
 
 def share_above(values, threshold=4):
     """Доля оценок не ниже порога, в процентах."""
+    if not values:
+        return 0.0
     good = [v for v in values if v >= threshold]
     return 100.0 * len(good) / len(values)
